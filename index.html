@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teguh Setiawan — Backend Engineer</title>
+  <meta name="description"
+    content="Teguh Setiawan, backend engineer di Sleman, Yogyakarta dengan pengalaman lebih dari 4 tahun memakai Go dan Node.js. Sedang belajar full stack.">
+  <meta property="og:title" content="Teguh Setiawan — Backend Engineer">
+  <meta property="og:description"
+    content="Merapikan mesin di balik layar dengan Go dan Node.js. Sekarang belajar bikin tampilannya.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f8f7f3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Langsung ke isi</a>
+
+  <!-- Rel vertikal kiri ala editorial Swiss -->
+  <aside class="rail" aria-label="Tautan cepat">
+    <a class="rail-cta" href="#kontak">Ajak ngobrol</a>
+  </aside>
+
+  <div class="shell">
+    <!-- Navigasi atas + garis progres gulir -->
+    <header class="topbar">
+      <a class="brand" href="#beranda">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span class="brand-text">Backend Engineer <span class="brand-sep">|</span> Sleman, Yogyakarta</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#beranda" data-nav="beranda" aria-current="true">Beranda</a>
+        <a href="#pengalaman" data-nav="pengalaman">Jejak kerja</a>
+        <a href="#portofolio" data-nav="portofolio">Proyek</a>
+        <a href="#stack" data-nav="stack">Stack</a>
+        <a href="#kontak" data-nav="kontak">Kontak</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Ganti ke mode gelap"
+          aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </button>
+      </div>
+      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="beranda">
+        <div class="hero-mark" aria-hidden="true">
+          <span class="plus">+</span>
+          <span class="credit">© teguh setiawan</span>
+        </div>
+
+        <div class="hero-copy hero-enter" style="--d: 0ms">
+          <p class="eyebrow">
+            <span class="eyebrow-prompt" aria-hidden="true">&gt;_</span>
+            <span>teguh setiawan</span>
+          </p>
+          <p class="hero-statement">
+            Saya biasa merapikan mesin di balik layar.
+            <span>Sekarang saya belajar bikin tampilannya.</span>
+          </p>
+        </div>
+
+        <div class="hero-stage">
+          <h1 class="wordmark hero-enter" style="--d: 90ms" aria-label="Teguh Setiawan">
+            <span class="wordmark-main">teguh</span>
+          </h1>
+
+          <figure class="hero-figure hero-enter" id="hero-parallax" style="--d: 140ms">
+            <img src="assets/hero-coding.jpg" alt="Laptop dengan tampilan kode mode gelap di meja kerja minimalis"
+              width="900" height="1200">
+          </figure>
+        </div>
+
+        <div class="hero-bottom hero-enter" style="--d: 180ms">
+          <p class="hero-bio">
+            Empat tahun lebih saya membantu tim membangun backend yang tenang dan bisa diandalkan — dari pembayaran
+            bank, analitik saham, sampai sistem armada tambang — terutama dengan Go dan Node.js.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#portofolio">Intip 8 proyek saya</a>
+            <a class="btn-secondary" href="assets/Teguh-Setiawan-CV.pdf" download>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+              </svg>
+              <span>Unduh CV</span>
+            </a>
+          </div>
+          <p class="hero-meta">
+            <span>Sleman, Yogyakarta</span>
+            <span class="meta-div" aria-hidden="true">|</span>
+            <span>2021 – 2026</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Pita teknologi penuh berikon -->
+      <section class="tech-strip" aria-label="Teknologi utama">
+        <ul class="tech-list reveal">
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10h6M3 14h4" />
+              <circle cx="15" cy="12" r="5" />
+            </svg>
+            <span>Go</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" />
+              <path d="M9 14V9l6 6V9" />
+            </svg>
+            <span>Node.js</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3c-3 0-3 1.5-3 3v3h6V6c0-1.5 0-3-3-3Z" />
+              <path d="M12 21c3 0 3-1.5 3-3v-3H9v3c0 1.5 0 3 3 3Z" />
+              <path d="M6 9H4.5C3.5 9 3 10 3 12s.5 3 1.5 3H9V9H6Z" />
+              <path d="M18 15h1.5c1 0 1.5-1 1.5-3s-.5-3-1.5-3H15v6h3Z" />
+            </svg>
+            <span>Python</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="8" ry="3" />
+              <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+              <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+            </svg>
+            <span>PostgreSQL</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="6" rx="7" ry="3" />
+              <path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+              <path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6" />
+            </svg>
+            <span>MySQL</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+            </svg>
+            <span>REST API</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3" />
+              <polygon points="12 4.5 18.5 16 5.5 16 12 4.5" />
+            </svg>
+            <span>GraphQL</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="10" width="4" height="4" />
+              <rect x="8" y="10" width="4" height="4" />
+              <rect x="13" y="10" width="4" height="4" />
+              <rect x="8" y="5" width="4" height="4" />
+              <path d="M2 15h17c1 0 2-.5 3-2" />
+            </svg>
+            <span>Docker</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="2.5" />
+              <circle cx="18" cy="6" r="2.5" />
+              <circle cx="12" cy="18" r="2.5" />
+              <path d="M6 8.5V12c0 2 2 3 6 3s6-1 6-3V8.5M12 15v.5" />
+            </svg>
+            <span>Git</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- PENGALAMAN: lebar penuh + garis progres gulir animasi -->
+      <section class="section" id="pengalaman" aria-labelledby="judul-pengalaman">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <h2 id="judul-pengalaman">
+              <svg class="head-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="6" cy="6" r="2.5" />
+                <circle cx="6" cy="18" r="2.5" />
+                <circle cx="18" cy="6" r="2.5" />
+                <path d="M6 8.5v7M18 8.5c0 4-6 3-12 7" />
+              </svg>
+              <span>Jejak kerja</span>
+            </h2>
+            <p class="section-sub">Semua proyek di bawah ini saya kerjakan bareng tim di <strong>PT Xapiens Teknologi
+                Indonesia</strong>, Yogyakarta.</p>
+          </div>
+          <p class="section-meta-badge">8 proyek · 2021 – 2026</p>
+        </div>
+
+        <ol class="timeline" id="timeline">
+          <div class="timeline-progress" id="timeline-progress" aria-hidden="true"></div>
+
+          <li class="timeline-item is-current reveal" data-step>
+            <div class="timeline-meta">
+              <h3>Moola</h3>
+              <p class="timeline-date">Apr 2024 – Jan 2026</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Biar kerjaan kantor &amp; tiket internal lebih rapi</h4>
+              <p>Merakit layanan backend untuk melacak tugas harian, laporan kendala, dan mengotomatiskan proses yang
+                sebelumnya manual.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Di proyek ini saya fokus merancang API manajemen tugas dan alur tiket internal supaya koordinasi
+                    tim operasional lebih ringan dan jelas statusnya.</p>
+                  <p class="tag-row"><span>Backend</span><span>REST API</span><span>PT Xapiens</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-step>
+            <div class="timeline-meta">
+              <h3>PEFINDO Rating</h3>
+              <p class="timeline-date">Nov 2024 – Mar 2025</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Mesin penilaian untuk emiten saham publik</h4>
+              <p>Membangun backend skoring dan analitik dari nol untuk membantu mengevaluasi serta memberi peringkat
+                emiten.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Saya menulis layanan inti dengan Go dan REST API agar pengolahan parameter evaluasi berjalan
+                    konsisten dan mudah dirawat.</p>
+                  <p class="tag-row"><span>Go</span><span>REST API</span><span>Keuangan</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-step>
+            <div class="timeline-meta">
+              <h3>Kideco Matrix</h3>
+              <p class="timeline-date">Okt – Nov 2024</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Menghitung performa tambang dari siklus kerja &amp; cuaca</h4>
+              <p>Menerjemahkan aturan lapangan menjadi logika perhitungan metrik operasional di Go, lalu memastikan
+                hasilnya sesuai standar.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Fokus utamanya adalah ketepatan rumus dan validasi data supaya tim lapangan bisa langsung
+                    mempercayai angkanya.</p>
+                  <p class="tag-row"><span>Go</span><span>Logika Bisnis</span><span>Pertambangan</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-step>
+            <div class="timeline-meta">
+              <h3>KADIN Membership</h3>
+              <p class="timeline-date">Des 2023 – Okt 2024</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Pengelolaan keanggotaan &amp; perpanjangan lisensi</h4>
+              <p>Membangun fitur backend yang memudahkan anggota mengurus data keanggotaan, lisensi, dan administrasi
+                tanpa ribet.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Merapikan alur pembaruan data dan dokumen anggota agar proses verifikasi internal jauh lebih
+                    lancar.</p>
+                  <p class="tag-row"><span>Backend</span><span>Keanggotaan</span><span>PT Xapiens</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-extra" data-step hidden>
+            <div class="timeline-meta">
+              <h3>Web KADIN</h3>
+              <p class="timeline-date">Jul 2023 – Okt 2024</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Merawat situs resmi KADIN Indonesia</h4>
+              <p>Mengelola dan mengoptimalkan situs profil resmi berbasis WordPress, dari pembaruan konten sampai
+                kecepatan muat halaman.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Menjaga situs tetap stabil, cepat dibuka, dan rapi saat tim konten mengunggah informasi terbaru.
+                  </p>
+                  <p class="tag-row"><span>WordPress</span><span>Performa Web</span><span>PT Xapiens</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-extra" data-step hidden>
+            <div class="timeline-meta">
+              <h3>Xmine Fleeto</h3>
+              <p class="timeline-date">Jan – Apr 2023</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Memantau alat berat tambang secara real time</h4>
+              <p>Ikut mengembangkan layanan microservices untuk mengatur dan mengawasi operasional armada di lokasi
+                tambang.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Dibangun menggunakan Go microservices dan GraphQL API agar data kondisi alat berat mengalir cepat
+                    ke tim operasi.</p>
+                  <p class="tag-row"><span>Go</span><span>GraphQL</span><span>Microservices</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-extra" data-step hidden>
+            <div class="timeline-meta">
+              <h3>Host-to-Host Middleware</h3>
+              <p class="timeline-date">Jul – Okt 2022</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Jembatan pembayaran Bank Mandiri ↔ SAP Sinarmas</h4>
+              <p>Membangun dan menjaga middleware supaya transaksi perusahaan berjalan otomatis, aman, dan kuat
+                menampung trafik tinggi.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Diimplementasikan dengan Go dan REST API dengan perhatian ekstra pada keamanan dan keandalan
+                    transaksi.</p>
+                  <p class="tag-row"><span>Go</span><span>REST API</span><span>Perbankan</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-extra" data-step hidden>
+            <div class="timeline-meta">
+              <h3>1Medix</h3>
+              <p class="timeline-date">Jul 2021 – Mei 2022</p>
+            </div>
+            <div class="timeline-body">
+              <h4>Pendaftaran vaksinasi publik COVID-19</h4>
+              <p>Membangun backend dari nol supaya masyarakat bisa mendaftar dan mendapatkan jadwal vaksin dengan
+                tenang.</p>
+              <details class="details">
+                <summary>Cerita singkat <span class="plus-toggle" aria-hidden="true">+</span></summary>
+                <div class="details-content">
+                  <p>Menggunakan Node.js dan GraphQL untuk menangani alur registrasi, pemilihan jadwal, dan pengelolaan
+                    data peserta.</p>
+                  <p class="tag-row"><span>Node.js</span><span>GraphQL</span><span>Kesehatan</span></p>
+                </div>
+              </details>
+            </div>
+          </li>
+        </ol>
+
+        <div class="section-action reveal">
+          <button class="btn-outline" type="button" id="toggle-timeline" aria-expanded="false">
+            <span>Buka 4 proyek sebelumnya</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- PORTOFOLIO: SELURUH 8 PROYEK + FILTER INTERAKTIF -->
+      <section class="section section-surface" id="portofolio" aria-labelledby="judul-portofolio">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <h2 id="judul-portofolio">
+              <svg class="head-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" />
+              </svg>
+              <span>Semua proyek (8)</span>
+            </h2>
+            <p class="section-sub">Seluruh sistem yang pernah saya bantu bangun dan rawat — lengkap dengan peran teknis
+              dan tumpukan teknologinya.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter proyek">
+            <button class="filter-btn is-active" type="button" data-filter="all">Semua (8)</button>
+            <button class="filter-btn" type="button" data-filter="go">Go (4)</button>
+            <button class="filter-btn" type="button" data-filter="node">Node.js (1)</button>
+            <button class="filter-btn" type="button" data-filter="platform">Web &amp; Platform (3)</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- 1. Bank Mandiri & SAP Sinarmas -->
+          <article class="project-card reveal" data-cat="go">
+            <div class="project-thumb">
+              <img src="assets/photo-mandiri.jpg"
+                alt="Infrastruktur server pembayaran dan jaringan fiber optik untuk integrasi Bank Mandiri dan SAP Sinarmas"
+                loading="lazy" width="1280" height="720">
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Perbankan</span><span class="meta-bar">|</span><span class="muted">Jul – Okt
+                  2022</span></p>
+              <h3>Host-to-Host Bank Mandiri &amp; SAP Sinarmas</h3>
+              <p>Menghubungkan sistem pembayaran perusahaan agar berjalan otomatis, aman, dan tetap stabil di volume
+                transaksi tinggi.</p>
+              <p class="project-tags"><span>Go</span><span>REST API</span><span>Middleware</span></p>
+            </div>
+          </article>
+
+          <!-- 2. PEFINDO Rating -->
+          <article class="project-card reveal" data-cat="go" style="--delay: 70ms">
+            <div class="project-thumb">
+              <img src="assets/photo-pefindo.jpg"
+                alt="Layar analitik pasar saham untuk aplikasi skoring dan peringkat emiten PEFINDO" loading="lazy"
+                width="1280" height="720">
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Keuangan</span><span class="meta-bar">|</span><span class="muted">Nov 2024 –
+                  Mar 2025</span></p>
+              <h3>PEFINDO Rating</h3>
+              <p>Backend skoring dan analitik yang saya bangun dari nol untuk membantu mengevaluasi dan memeringkat
+                emiten saham publik.</p>
+              <p class="project-tags"><span>Go</span><span>REST API</span><span>Analitik</span></p>
+            </div>
+          </article>
+
+          <!-- 3. Xmine Fleeto -->
+          <article class="project-card reveal" data-cat="go" style="--delay: 140ms">
+            <div class="project-thumb">
+              <img src="assets/photo-fleeto.jpg"
+                alt="Truk tambang berat beroperasi di area tambang terbuka saat senja untuk proyek Xmine Fleeto"
+                loading="lazy" width="1280" height="720">
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Pertambangan</span><span class="meta-bar">|</span><span class="muted">Jan –
+                  Apr 2023</span></p>
+              <h3>Xmine Fleeto</h3>
+              <p>Layanan microservices untuk memantau dan mengatur armada alat berat di tambang secara real time.</p>
+              <p class="project-tags"><span>Go</span><span>GraphQL</span><span>Microservices</span></p>
+            </div>
+          </article>
+
+          <!-- 4. 1Medix -->
+          <article class="project-card reveal" data-cat="node" style="--delay: 210ms">
+            <div class="project-thumb">
+              <img src="assets/photo-1medix.jpg" alt="Visual penjadwalan vaksinasi publik untuk sistem 1Medix"
+                loading="lazy" width="1280" height="720">
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Kesehatan</span><span class="meta-bar">|</span><span class="muted">Jul 2021
+                  – Mei 2022</span></p>
+              <h3>1Medix</h3>
+              <p>Backend pendaftaran dan penjadwalan vaksinasi COVID-19 yang dirakit dari nol agar mudah diakses
+                masyarakat.</p>
+              <p class="project-tags"><span>Node.js</span><span>GraphQL</span><span>Penjadwalan</span></p>
+            </div>
+          </article>
+
+          <!-- 5. Moola -->
+          <article class="project-card reveal" data-cat="platform">
+            <div class="project-thumb thumb-ui">
+              <div class="ui-mock">
+                <div class="ui-mock-bar"><span></span><span></span><span></span><em>POST /tickets</em></div>
+                <div class="ui-mock-rows">
+                  <div class="ui-row"><b class="dot-ok"></b><span>Pelacakan tugas</span><i>Aktif</i></div>
+                  <div class="ui-row"><b class="dot-accent"></b><span>Laporan kendala</span><i>Proses</i></div>
+                  <div class="ui-row"><b class="dot-ok"></b><span>Otomasi alur</span><i>Siap</i></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Internal Ops</span><span class="meta-bar">|</span><span class="muted">Apr
+                  2024 – Jan 2026</span></p>
+              <h3>Moola</h3>
+              <p>Backend manajemen kantor dan tiket internal untuk melacak tugas, laporan kendala, dan otomasi proses
+                kerja.</p>
+              <p class="project-tags"><span>Backend</span><span>REST API</span><span>Ticketing</span></p>
+            </div>
+          </article>
+
+          <!-- 6. Kideco Matrix -->
+          <article class="project-card reveal" data-cat="go" style="--delay: 70ms">
+            <div class="project-thumb thumb-ui">
+              <div class="ui-mock ui-mock-code">
+                <div class="ui-mock-bar"><span></span><span></span><span></span><em>matrix.go</em></div>
+                <pre><code><b>func</b> CalcMatrix(cycle, weather) {
+  score := baseRate(cycle)
+  <b>return</b> validate(score, weather)
+}</code></pre>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Pertambangan</span><span class="meta-bar">|</span><span class="muted">Okt –
+                  Nov 2024</span></p>
+              <h3>Kideco Matrix</h3>
+              <p>Mesin kalkulasi logika bisnis untuk menghitung matriks kinerja tambang berdasarkan siklus kerja dan
+                cuaca.</p>
+              <p class="project-tags"><span>Go</span><span>Logika Bisnis</span><span>Validasi Data</span></p>
+            </div>
+          </article>
+
+          <!-- 7. KADIN Membership -->
+          <article class="project-card reveal" data-cat="platform" style="--delay: 140ms">
+            <div class="project-thumb thumb-ui">
+              <div class="ui-mock">
+                <div class="ui-mock-bar"><span></span><span></span><span></span><em>/members/license</em></div>
+                <div class="ui-mock-rows">
+                  <div class="ui-row"><b class="dot-ok"></b><span>Data keanggotaan</span><i>Sinkron</i></div>
+                  <div class="ui-row"><b class="dot-accent"></b><span>Perpanjangan lisensi</span><i>Verifikasi</i></div>
+                  <div class="ui-row"><b class="dot-ok"></b><span>Administrasi anggota</span><i>Aktif</i></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Keanggotaan</span><span class="meta-bar">|</span><span class="muted">Des
+                  2023 – Okt 2024</span></p>
+              <h3>KADIN Membership</h3>
+              <p>Fitur backend untuk mengelola data keanggotaan, perpanjangan lisensi, dan administrasi anggota KADIN.
+              </p>
+              <p class="project-tags"><span>Backend</span><span>Lisensi</span><span>Admin System</span></p>
+            </div>
+          </article>
+
+          <!-- 8. Situs Resmi KADIN Indonesia -->
+          <article class="project-card reveal" data-cat="platform" style="--delay: 210ms">
+            <div class="project-thumb thumb-ui">
+              <div class="ui-mock ui-mock-web">
+                <div class="ui-mock-bar"><span></span><span></span><span></span><em>kadin.id</em></div>
+                <div class="ui-web-grid">
+                  <div class="ui-web-hero"></div>
+                  <div class="ui-web-col"></div>
+                  <div class="ui-web-col"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-meta"><span>Web Profil</span><span class="meta-bar">|</span><span class="muted">Jul 2023
+                  – Okt 2024</span></p>
+              <h3>Situs Resmi KADIN Indonesia</h3>
+              <p>Pengembangan dan perawatan situs resmi berbasis WordPress, mencakup manajemen konten dan optimasi
+                performa.</p>
+              <p class="project-tags"><span>WordPress</span><span>CMS</span><span>Performa Web</span></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- STACK & PENDIDIKAN -->
+      <section class="section split-section" id="stack" aria-labelledby="judul-stack">
+        <div class="stack-col reveal">
+          <div class="section-head">
+            <div class="section-head-left">
+              <h2 id="judul-stack">Dari database sampai ke layar</h2>
+              <p class="section-sub">Tiga lapis bawah adalah rumah saya sehari-hari. Lapisan paling atas sedang saya
+                pelajari pelan-pelan biar bisa merakit satu fitur dari ujung ke ujung.</p>
+            </div>
+          </div>
+          <ol class="layers">
+            <li class="layer is-learning">
+              <strong>Tampilan</strong>
+              <span>HTML, CSS, JavaScript, Next.js</span>
+              <em>Sedang belajar</em>
+            </li>
+            <li class="layer">
+              <strong>API</strong>
+              <span>REST API, GraphQL</span>
+            </li>
+            <li class="layer">
+              <strong>Layanan</strong>
+              <span>Go, Node.js, Python, Microservices, Docker, Git</span>
+            </li>
+            <li class="layer">
+              <strong>Database</strong>
+              <span>PostgreSQL, MySQL</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="edu-col reveal" style="--delay: 90ms">
+          <div class="section-head">
+            <div class="section-head-left">
+              <h2>Belajar &amp; sertifikasi</h2>
+            </div>
+          </div>
+          <dl class="edu-list">
+            <div>
+              <dt>Universitas Teknologi Yogyakarta</dt>
+              <dd>Teknik Informatika · 2016 – 2020</dd>
+            </div>
+            <div>
+              <dt>SMK Negeri 2 Banjar</dt>
+              <dd>Teknik Komputer Jaringan · 2013 – 2016</dd>
+            </div>
+          </dl>
+          <ul class="course-list">
+            <li><span>Golang — Udemy</span><span class="year">2022</span></li>
+            <li><span>Node.js — Refactory</span><span class="year">2021</span></li>
+            <li><span>Scrum Fundamentals Certified — SCRUMstudy</span><span class="year">2020</span></li>
+            <li><span>Agile Development using Scrum — Sanbercode</span><span class="year">2020</span></li>
+            <li><span>Python Data Science &amp; Advance Python — Sanbercode</span><span class="year">2020</span></li>
+            <li><span>Machine Learning — Digital Talent Scholarship</span><span class="year">2019</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- KONTAK: pita gelap modern & interaktif -->
+      <footer class="contact-band" id="kontak" aria-labelledby="judul-kontak">
+        <div class="contact-grid">
+          <div class="contact-lead reveal">
+            <span class="availability-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Terbuka untuk diskusi backend &amp; full stack</span>
+            </span>
+            <h2 id="judul-kontak">Lagi butuh backend yang tenang dan rapi? Yuk ngobrol.</h2>
+            <p class="contact-desc">Baik untuk kolaborasi proyek, merapikan API yang ada, atau sekadar menyapa — kirim
+              pesan kapan saja.</p>
+            <div class="hero-actions">
+              <a class="contact-cta-primary" href="mailto:setiawanteguh1304@gmail.com">
+                <span>Kirim email</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <button class="contact-cta-ghost" type="button" id="copy-email" hidden>Salin alamat email</button>
+              <a class="contact-cta-ghost" href="assets/Teguh-Setiawan-CV.pdf" download>Unduh CV (PDF)</a>
+            </div>
+            <p class="status-msg" id="copy-status" role="status"></p>
+          </div>
+
+          <div class="contact-panel reveal" style="--delay: 90ms">
+            <a class="contact-item" href="mailto:setiawanteguh1304@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">setiawanteguh1304@gmail.com</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-item" href="tel:+6281906889041">
+              <span class="contact-label">Telepon / WA</span>
+              <span class="contact-value">0819-0688-9041</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-item" href="https://linkedin.com/in/teguh-setiawan-id">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/teguh-setiawan-id</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="contact-item is-static">
+              <span class="contact-label">Basis</span>
+              <span class="contact-value">Sleman, Daerah Istimewa Yogyakarta</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-footer">
+          <p>© 2026 Teguh Setiawan</p>
+          <a class="back-top" href="#beranda">Kembali ke atas ↑</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+
+</html>
