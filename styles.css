@@ -42,7 +42,7 @@
 
 /* ---------- Reset & Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body {
   margin: 0;
   background: var(--bg);
@@ -52,6 +52,7 @@ body {
   transition: background-color 280ms var(--ease-lux), color 280ms var(--ease-lux);
 }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure, pre { margin: 0; padding: 0; }
+h1, h2, h3, h4, .hero-statement { text-wrap: balance; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
@@ -723,40 +724,107 @@ button { font: inherit; cursor: pointer; }
   }
 }
 
+.hero-copy,
+.hero-bottom,
+.timeline-meta,
+.timeline-body,
+.project-card,
+.stack-col,
+.edu-col,
+.contact-lead,
+.contact-panel {
+  min-width: 0;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 82rem) {
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (max-width: 62rem) {
+@media (max-width: 64rem) {
   .brand-text { display: none; }
   .hero {
-    grid-template-columns: 1fr;
-    grid-template-areas: "copy" "stage" "bottom" "figure";
+    grid-template-columns: minmax(0, 1.2fr) minmax(13rem, 0.72fr);
     min-height: auto;
+    padding-bottom: 1rem;
   }
-  .wordmark { font-size: clamp(4.75rem, 21vw, 10rem); margin-block: 0.5rem 0.75rem; }
-  .hero-figure { width: min(22rem, 88%); margin: 0 auto 2rem; }
+  .hero-mark { display: none; }
+  .wordmark { font-size: clamp(4.25rem, 14.5vw, 8.5rem); }
+  .hero-figure {
+    width: 100%;
+    max-width: 19rem;
+    margin: 0;
+  }
   .hero-bottom { max-width: 34rem; padding-top: 0.5rem; padding-bottom: 1.5rem; }
   .split-section, .contact-grid { grid-template-columns: 1fr; gap: 2.75rem; }
-  .timeline-item { grid-template-columns: 1fr; gap: 0.45rem; }
+  .timeline-item { grid-template-columns: minmax(11rem, 28%) 1fr; gap: 0.75rem 1.75rem; }
 }
 
 @media (max-width: 48rem) {
   .rail { display: none; }
   .shell { margin-left: 0; }
-  .topbar { flex-wrap: wrap; padding: 0.75rem 1.25rem; gap: 0.5rem 1rem; }
-  .nav { order: 3; width: 100%; justify-content: space-between; gap: 0.5rem; padding-top: 0.25rem; }
-  .nav a, .nav a:link, .nav a:visited { font-size: 0.875rem; white-space: nowrap; }
-  .hero, .tech-strip, .section, .contact-band { padding-inline: 1.25rem; }
-  .hero { min-height: auto; }
-  .hero-mark { display: none; }
-  .tech-list { justify-content: flex-start; gap: 0.65rem 1.25rem; }
+  .topbar {
+    flex-wrap: wrap;
+    padding: 0.75rem max(1.25rem, env(safe-area-inset-right)) 0.6rem max(1.25rem, env(safe-area-inset-left));
+    gap: 0.4rem 1rem;
+  }
+  .theme-toggle { width: 2.75rem; height: 2.75rem; }
+  .nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.35rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-top: 0.1rem;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a, .nav a:link, .nav a:visited {
+    min-height: 2.75rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+  .hero, .tech-strip, .section, .contact-band {
+    padding-inline: max(1.25rem, env(safe-area-inset-left));
+  }
+  .tech-list { justify-content: flex-start; gap: 0.7rem 1.25rem; }
+  .timeline-item { grid-template-columns: 1fr; gap: 0.45rem; }
+  .filter-btn { min-height: 2.75rem; }
+  .details summary { min-height: 2.75rem; }
+  .contact-band { padding-bottom: max(2.5rem, env(safe-area-inset-bottom)); }
+  .contact-item { grid-template-columns: 1fr auto; }
+  .contact-label { grid-column: 1 / -1; }
+}
+
+@media (max-width: 42rem) {
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-areas: "copy" "stage" "bottom" "figure";
+    padding-bottom: 2rem;
+  }
+  .wordmark {
+    font-size: clamp(4.2rem, 22vw, 7.5rem);
+    margin-block: 0.35rem 0.65rem;
+  }
+  .hero-figure {
+    max-width: 22rem;
+    width: 100%;
+    margin: 0.5rem auto 0;
+  }
+  .hero-bottom { padding-bottom: 0.75rem; }
   .project-grid { grid-template-columns: 1fr; }
   .layer { grid-template-columns: 1fr; }
   .course-list li { flex-direction: column; gap: 0.15rem; }
-  .contact-item { grid-template-columns: 1fr auto; }
-  .contact-label { grid-column: 1 / -1; }
+}
+
+@media (max-width: 24rem) {
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    flex: 1 1 100%;
+  }
+  .nav a, .nav a:link, .nav a:visited {
+    font-size: 0.8125rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
